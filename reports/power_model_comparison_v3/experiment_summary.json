@@ -1,0 +1,44 @@
+{
+    "experiment": "PM100 Power Model Comparison V3",
+    "total_eligible_jobs": 131654,
+    "training_jobs": 105323,
+    "testing_jobs": 26331,
+    "training_start": "2020-05-06 07:05:57+00:00",
+    "training_end": "2020-10-04 01:26:59+00:00",
+    "testing_start": "2020-10-04 01:26:59+00:00",
+    "testing_end": "2020-10-13 04:46:59+00:00",
+    "target": "node_power_mean",
+    "target_unit": "Watts",
+    "split": "Chronological 80/20",
+    "random_state": 42,
+    "features_model_a": [
+        "num_nodes_alloc",
+        "num_cores_alloc",
+        "num_gpus_alloc",
+        "mem_alloc",
+        "start_hour",
+        "start_dayofweek",
+        "start_month"
+    ],
+    "additional_features_model_b": [
+        "num_nodes_req",
+        "num_cores_req",
+        "num_gpus_req",
+        "mem_req",
+        "cores_per_task",
+        "num_tasks",
+        "time_limit",
+        "partition",
+        "qos"
+    ],
+    "excluded_features": [
+        "run_time",
+        "end_time",
+        "submit_time",
+        "eligible_time",
+        "user_id",
+        "power_array_statistics",
+        "observed_energy"
+    ],
+    "interpretation": "Predicted power comparison only. Not a measurement of counterfactual energy or cooling savings."
+}
