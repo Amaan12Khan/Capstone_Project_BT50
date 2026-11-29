@@ -1,0 +1,12 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+data/
+models/
+models.zip
+reports.zip
+*.log
+reports/**/test_predictions.csv
+reports/**/all_predictions.csv
+reports/**/heldout_predictions.csv
